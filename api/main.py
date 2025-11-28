@@ -1,7 +1,8 @@
-from fastapi import FastAPI
+import sys
+import os
 
-app = FastAPI()
+# Add the backend directory to sys.path so we can import from app
+# This allows Vercel to find the 'app' module located in '../backend/app'
+sys.path.append(os.path.join(os.path.dirname(__file__), '../backend'))
 
-@app.get("/")
-def home():
-    return {"message": "Hello from FastAPI"}
+from app.main import app

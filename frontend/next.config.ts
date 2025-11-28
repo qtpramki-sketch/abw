@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  basePath: process.env.FAST_BASE_PATH || "/abw",
+  basePath: process.env.FAST_BASE_PATH || "",
   /* other config options here */
 };
 
