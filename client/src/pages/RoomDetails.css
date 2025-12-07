@@ -1,0 +1,134 @@
+.room-details-page {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.room-details-header {
+    margin-bottom: 2rem;
+}
+
+.back-link {
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.back-link:hover {
+    color: #c0a062;
+}
+
+.room-details-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #333;
+}
+
+.room-details-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+}
+
+.room-details-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.room-details-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.price-tag {
+    margin-bottom: 1.5rem;
+}
+
+.amount {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #c0a062;
+}
+
+.per-night {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.room-meta {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 500;
+    color: #555;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+}
+
+.description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 2rem;
+}
+
+.amenities-section h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.amenities-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.amenities-list li {
+    position: relative;
+    padding-left: 1.5rem;
+    color: #555;
+}
+
+.amenities-list li::before {
+    content: "•";
+    color: #c0a062;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.btn-book-room {
+    background-color: #c0a062;
+    color: #fff;
+    border: none;
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: auto;
+}
+
+.btn-book-room:hover {
+    background-color: #a08042;
+}
+
+.room-not-found {
+    text-align: center;
+    padding: 4rem;
+}
+
+@media screen and (max-width: 900px) {
+    .room-details-content {
+        grid-template-columns: 1fr;
+    }
+}

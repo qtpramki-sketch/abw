@@ -1,0 +1,266 @@
+.events-page {
+    min-height: 100vh;
+}
+
+.events-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('/images/events_hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+}
+
+.events-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.events-hero p {
+    font-size: 1.5rem;
+}
+
+.events-intro {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.events-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.events-intro p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #666;
+}
+
+.events-grid {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.event-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.event-card:nth-child(even) {
+    direction: rtl;
+}
+
+.event-card:nth-child(even) .event-content {
+    direction: ltr;
+}
+
+.event-image {
+    height: 500px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+}
+
+.event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.event-card:hover .event-image img {
+    transform: scale(1.02);
+}
+
+.event-content {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.event-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.event-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.event-date,
+.event-time,
+.event-location,
+.event-deadline {
+    margin-bottom: 0.75rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.event-date strong,
+.event-location strong,
+.event-deadline strong {
+    color: #333;
+}
+
+.event-time {
+    color: #c0a062;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.event-admission {
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    border-left: 3px solid #c0a062;
+}
+
+.event-admission strong {
+    color: #333;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.event-admission p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.event-note {
+    background: #fff3cd;
+    padding: 0.75rem;
+    border-radius: 4px;
+    color: #856404;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.event-capacity {
+    margin-bottom: 1rem;
+    color: #555;
+}
+
+.event-features {
+    margin-bottom: 1.5rem;
+}
+
+.event-features ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 0.5rem;
+}
+
+.event-features li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #666;
+}
+
+.event-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #c0a062;
+    font-weight: bold;
+}
+
+.btn-inquire {
+    background-color: #333;
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: flex-start;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-inquire:hover {
+    background-color: #c0a062;
+}
+
+.events-cta {
+    background: linear-gradient(135deg, #c0a062 0%, #a08042 100%);
+    color: #fff;
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-top: 4rem;
+}
+
+.events-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.events-cta p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn-contact {
+    background-color: #fff;
+    color: #333;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-contact:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+@media screen and (max-width: 900px) {
+    .event-card {
+        grid-template-columns: 1fr;
+    }
+
+    .event-card:nth-child(even) {
+        direction: ltr;
+    }
+
+    .events-hero h1 {
+        font-size: 2.5rem;
+    }
+}
